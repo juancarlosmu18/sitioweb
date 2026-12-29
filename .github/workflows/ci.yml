@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validar HTML, JS y JSON
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validar archivos JSON
+        run: python .github/scripts/check_json.py
+
+      - name: Validar sintaxis JS (script clásico)
+        run: node --check script.js
+
+      - name: Validar sintaxis JS (módulos ES)
+        shell: bash
+        run: |
+          for f in db.js offers-db.js categories-db.js admin.js offers.js products-module.js product-module.js catalog-utils.js; do
+            cp "$f" "$RUNNER_TEMP/check.mjs"
+            node --check "$RUNNER_TEMP/check.mjs"
+          done
+          echo "Sintaxis de módulos ES correcta"
+
+      - name: Validar estructura HTML
+        run: python .github/scripts/check_html.py
