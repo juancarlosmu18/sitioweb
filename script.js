@@ -6,30 +6,6 @@ if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
       .catch(err => console.error('Error registrando SW', err));
   });
 }
-// ==================== CONTADOR DE VISITAS ====================
-// Deshabilitado temporalmente: no se invoca desde main() (ver más abajo)
-// mientras no se defina un backend propio para el conteo de visitas.
-async function initVisitCounter() {
-  const el = document.querySelector('[data-visit-count]');
-  if (!el) return;
-
-  try {
-    const resp = await fetch('https://api.countapi.xyz/hit/cocoayvainilla/visitas', {
-      method: 'GET',
-      signal: AbortSignal.timeout(4000)
-    });
-
-    if (resp.ok) {
-      const data = await resp.json();
-      el.textContent = data.value || "0";
-    } else {
-      el.textContent = "—";
-    }
-  } catch (err) {
-    el.textContent = "—";
-    console.log("Contador de visitas no disponible");
-  }
-}
 // Inicializa los enlaces de WhatsApp en la página de contacto y otros lugares
 function initWhatsAppLinks() {
   const links = document.querySelectorAll('[data-whatsapp-link]');
@@ -49,8 +25,6 @@ function buildWhatsAppLink(message) {
 /*
   Cocoa & Vainilla — JS básico
   - Menú móvil
-  - Render de productos por categoría
-  - Página de producto individual por querystring (?id=...)
   - Links de WhatsApp con mensaje predefinido
   - Animación simple de aparición (fade-in)
 
@@ -136,9 +110,6 @@ function main() {
   initYear();
   initMobileNav();
   initWhatsAppLinks();
- // initVisitCounter();
- // initProductGrids();
- // initProductDetail();
   initFadeIn();
 }
 

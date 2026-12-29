@@ -636,19 +636,6 @@ button:focus-visible {
   color: var(--muted);
 }
 
-.footer-visits {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
-}
-
-.footer-visits strong {
-  color: var(--text);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
 .footer-links a:hover {
   color: var(--text);
 }

@@ -46,24 +46,4 @@ export async function addCategory(name) {
   });
 }
 
-export async function deleteCategory(id) {
-  const db = await openCatDB();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction(CAT_STORE, 'readwrite');
-    const store = tx.objectStore(CAT_STORE);
-    const req = store.delete(id);
-    req.onsuccess = () => resolve();
-    req.onerror = () => reject(req.error);
-  });
-}
 
-export async function updateCategory(id, name) {
-  const db = await openCatDB();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction(CAT_STORE, 'readwrite');
-    const store = tx.objectStore(CAT_STORE);
-    const req = store.put({ id, name });
-    req.onsuccess = () => resolve();
-    req.onerror = () => reject(req.error);
-  });
-}
