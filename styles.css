@@ -677,6 +677,8 @@ button:focus-visible {
 
 .wa-float svg {
   display: block;
+  width: 36px;
+  height: 36px;
 }
 
 /* Floating social networks (side rail, read-only links) */
@@ -714,6 +716,8 @@ button:focus-visible {
 
 .social-float svg {
   display: block;
+  width: 36px;
+  height: 36px;
 }
 
 .social-float .social-ig {
