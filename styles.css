@@ -675,6 +675,55 @@ button:focus-visible {
   transform: translateY(1px);
 }
 
+/* Floating social networks (side rail, read-only links) */
+.social-float {
+  position: fixed;
+  right: 16px;
+  bottom: 80px; /* just above the WhatsApp button */
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social-float a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: var(--shadow);
+  color: #fff;
+  transition: transform 160ms ease, filter 160ms ease, box-shadow 160ms ease;
+}
+
+.social-float a:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.social-float a:active {
+  transform: translateY(1px);
+}
+
+.social-float svg {
+  display: block;
+}
+
+.social-float .social-ig {
+  background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
+.social-float .social-fb {
+  background: #1877f2;
+}
+
+.social-float .social-tt {
+  background: #000000;
+}
+
 /* Utilities */
 .muted {
   color: var(--muted);
