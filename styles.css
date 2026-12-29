@@ -553,6 +553,11 @@ button:focus-visible {
   align-items: start;
 }
 
+/* La tarjeta de Ubicación ocupa todo el ancho, debajo de las otras tres. */
+.location-card {
+  grid-column: 1 / -1;
+}
+
 .social-links {
   display: grid;
   gap: 10px;
@@ -604,7 +609,7 @@ button:focus-visible {
 
 .map-embed iframe {
   width: 100%;
-  height: 260px;
+  height: 400px;
   border: 0;
   display: block;
 }
@@ -869,10 +874,10 @@ button:focus-visible {
   }
 }
 
-/* Cuatro tarjetas de contacto: en pantallas anchas entran las cuatro en una fila. */
+/* Tres tarjetas de contacto arriba; Ubicación abarca todo el ancho debajo. */
 @media (min-width: 1180px) {
   .contact-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
