@@ -18,3 +18,27 @@ Desktop.ini
 # Archivos temporales y logs
 *.tmp
 *.log
+
+# Imágenes fuente no publicadas (se conservan solo en local, fuera del repo)
+/3 leche.jpg
+/KPOPH.jpg
+/cacao.jpg
+/encargos-1.jpg
+/encargos-2.jpg
+/galletas-1.jpg
+/galletas-2.jpg
+/galletas-2.png
+/local.jpg
+/logo1.jpg
+/minni.png
+/napoleon.jpg
+/niñas.jpg
+/postres-1.jpg
+/postres-2.jpg
+/promo-cumpleanos.jpg.png
+/tortas-2.jpg
+/tortas-3.jpg
+/tortas-frias-1.jpg
+/tres leche.jpg
+/vela.jpg
+/yogurt.jpg
