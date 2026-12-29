@@ -1,4 +1,20 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+
+# Node
 node_modules/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Formatos de imagen que no son para la web (fotos fuente de iPhone, etc.)
+*.heic
+*.HEIC
+
+# Archivos temporales y logs
+*.tmp
+*.log

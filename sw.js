@@ -1,6 +1,6 @@
 // sw.js - Service Worker simplificado y actualizado
 
-const CACHE_NAME = 'cv-pwa-v10'; // Súbele la versión
+const CACHE_NAME = 'cv-pwa-v11'; // Súbele la versión
 
 const ASSETS = [
   '/',
@@ -84,6 +84,29 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  // Navegación (HTML): Network First. El contenido del sitio cambia seguido
+  // (productos, enlaces, textos) y así el visitante siempre ve la última
+  // versión; si no hay red, cae al caché para soporte offline.
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request).then(networkResponse => {
+        if (networkResponse && networkResponse.status === 200) {
+          const responseClone = networkResponse.clone();
+          caches.open(CACHE_NAME).then(cache => {
+            cache.put(event.request, responseClone);
+          }).catch(err => console.warn('SW: no se pudo actualizar el HTML en caché', err));
+        }
+        return networkResponse;
+      }).catch(() => {
+        return caches.match(event.request).then(cachedResponse => {
+          return cachedResponse || caches.match('/index.html');
+        });
+      })
+    );
+    return;
+  }
+
+  // Resto (CSS, JS, imágenes): Cache First.
   event.respondWith(
     caches.match(event.request).then(cachedResponse => {
       if (cachedResponse) {

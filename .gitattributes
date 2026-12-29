@@ -1,0 +1,13 @@
+# Normaliza los saltos de línea a LF en el repositorio.
+# Evita que un editor en Windows (CRLF) ensucie los diffs.
+* text=auto
+
+# Archivos binarios: git no debe tocar sus bytes.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.heic binary
+*.pdf binary
