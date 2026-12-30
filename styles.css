@@ -397,6 +397,16 @@ button:focus-visible {
   background: rgba(255, 255, 255, 0.72);
 }
 
+.btn-whatsapp {
+  background: #25d366;
+  color: #fff;
+  border-color: rgba(37, 211, 102, 0.6);
+}
+
+.btn-whatsapp:hover {
+  background: #1eb857;
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
