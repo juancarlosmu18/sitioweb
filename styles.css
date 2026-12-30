@@ -146,6 +146,7 @@ button:focus-visible {
   border-radius: 12px;
   color: var(--muted);
   font-size: 18px;
+  font-weight: 600;
   transition: background-color 160ms ease, color 160ms ease;
 }
 
