@@ -194,7 +194,7 @@ function tarjetaOferta(oferta) {
           <h3>${titulo}</h3>
           <p>${descripcion}</p>
           ${vigencia ? `<p class="offer-date">${escapeHtml(vigencia)}</p>` : ''}
-          <a class="btn btn-primary offer-cta" href="#" data-whatsapp-link data-whatsapp-message="${mensaje}">Pedir por WhatsApp</a>
+          <a class="btn btn-whatsapp offer-cta" href="#" data-whatsapp-link data-whatsapp-message="${mensaje}">Pedir por WhatsApp</a>
         </div>
       </article>
     `;

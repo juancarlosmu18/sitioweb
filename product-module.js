@@ -124,7 +124,7 @@ async function initProductDetail() {
       <p class="muted"><strong>Precio:</strong> ${formatPrice(pricing)}</p>
       ${pricing.note ? `<p class="muted">${pricing.note}</p>` : ''}
       <p>${product.description}</p>
-      <a class="btn btn-primary" href="${waLink}" target="_blank">Pedir por WhatsApp</a>
+      <a class="btn btn-whatsapp" href="${waLink}" target="_blank">Pedir por WhatsApp</a>
     </div>
   `;
 }
