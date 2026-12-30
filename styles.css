@@ -315,6 +315,36 @@ button:focus-visible {
   border-bottom: 1px solid rgba(36, 27, 34, 0.06);
 }
 
+/* Info strip (horarios y ubicación en el home) */
+.info-strip {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.info-item {
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(36, 27, 34, 0.10);
+  box-shadow: var(--shadow);
+}
+
+.info-item strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: rgba(91, 58, 42, 0.9);
+}
+
+.info-item p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text);
+}
+
 .section-title {
   font-family: "Playfair Display", serif;
   margin: 0 0 12px;
