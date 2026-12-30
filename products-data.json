@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-06-08T22:02:24.939Z",
+  "lastUpdated": "2026-12-30T00:46:22.764212+00:00",
   "categories": [
     {
       "id": "tortas",
@@ -29,15 +29,15 @@
       "name": "1/2 lb Caramelo",
       "shortDescription": "Ideal para celebraciones o para darte un gusto especial, es una torta que…",
       "description": "Ideal para celebraciones o para darte un gusto especial, es una torta que destaca por su sabor envolvente y su apariencia elegante. Un clásico que nunca pasa desapercibido.",
-      "price": 48000,
-      "priceFrom": 48000,
+      "price": 53000,
+      "priceFrom": 53000,
       "image": "caramelo.jpg",
       "size": "1/2 lb",
       "productName": "Caramelo",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 48000,
+        "amount": 53000,
         "currency": "COP"
       }
     },
@@ -47,15 +47,15 @@
       "name": "1/4 lb Caramelo",
       "shortDescription": "Ideal para celebraciones o para darte un gusto especial, es una torta que…",
       "description": "Ideal para celebraciones o para darte un gusto especial, es una torta que destaca por su sabor envolvente y su apariencia elegante. Un clásico que nunca pasa desapercibido.",
-      "price": 28000,
-      "priceFrom": 28000,
+      "price": 31000,
+      "priceFrom": 31000,
       "image": "caramelo.jpg",
       "size": "1/4 lb",
       "productName": "Caramelo",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 28000,
+        "amount": 31000,
         "currency": "COP"
       }
     },
@@ -65,15 +65,15 @@
       "name": "1/2 lb Torta Vainilla",
       "shortDescription": "La torta de vainilla es un clásico que nunca falla. Su bizcocho es suave,…",
       "description": "La torta de vainilla es un clásico que nunca falla. Su bizcocho es suave, esponjoso y delicadamente aromatizado, con ese sabor cálido y envolvente que la vainilla aporta en cada bocado.",
-      "price": 48000,
-      "priceFrom": 48000,
+      "price": 53000,
+      "priceFrom": 53000,
       "image": "vainilla.jpg",
       "size": "1/2 lb",
       "productName": "Torta Vainilla",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 48000,
+        "amount": 53000,
         "currency": "COP"
       }
     },
@@ -83,15 +83,15 @@
       "name": "1/4 lb Torta Vainilla",
       "shortDescription": "La torta de vainilla es un clásico que nunca falla. Su bizcocho es suave,…",
       "description": "La torta de vainilla es un clásico que nunca falla. Su bizcocho es suave, esponjoso y delicadamente aromatizado, con ese sabor cálido y envolvente que la vainilla aporta en cada bocado.",
-      "price": 28000,
-      "priceFrom": 28000,
+      "price": 31000,
+      "priceFrom": 31000,
       "image": "vainilla.jpg",
       "size": "1/4 lb",
       "productName": "Torta Vainilla",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 28000,
+        "amount": 31000,
         "currency": "COP"
       }
     },
@@ -101,15 +101,15 @@
       "name": "1/2 lb Torta Yogurt",
       "shortDescription": "La torta de yogurt es una opción suave y equilibrada, ideal para quienes…",
       "description": "La torta de yogurt es una opción suave y equilibrada, ideal para quienes prefieren un sabor más ligero y menos dulce. Su bizcocho es esponjoso y húmedo, con el toque característico del yogurt que aporta frescura y una ligera acidez muy agradable al paladar.",
-      "price": 48000,
-      "priceFrom": 48000,
+      "price": 53000,
+      "priceFrom": 53000,
       "image": "tortas-1.jpg",
       "size": "1/2 lb",
       "productName": "Torta Yogurt",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 48000,
+        "amount": 53000,
         "currency": "COP"
       }
     },
@@ -119,15 +119,15 @@
       "name": "1/4 lb Torta Yogurt",
       "shortDescription": "La torta de yogurt es una opción suave y equilibrada, ideal para quienes…",
       "description": "La torta de yogurt es una opción suave y equilibrada, ideal para quienes prefieren un sabor más ligero y menos dulce. Su bizcocho es esponjoso y húmedo, con el toque característico del yogurt que aporta frescura y una ligera acidez muy agradable al paladar.",
-      "price": 28000,
-      "priceFrom": 28000,
+      "price": 31000,
+      "priceFrom": 31000,
       "image": "tortas-1.jpg",
       "size": "1/4 lb",
       "productName": "Torta Yogurt",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 28000,
+        "amount": 31000,
         "currency": "COP"
       }
     },
@@ -137,15 +137,15 @@
       "name": "1/2 lb Torta leche con Dulce Fresas",
       "shortDescription": "La torta de dulce de fresa es una opción fresca, suave y llena de sabor frutal.…",
       "description": "La torta de dulce de fresa es una opción fresca, suave y llena de sabor frutal. Está elaborada con un bizcocho esponjoso que se combina con capas de dulce de fresa, aportando un equilibrio perfecto entre dulzura y un ligero toque ácido que la hace irresistible.",
-      "price": 48000,
-      "priceFrom": 48000,
+      "price": 53000,
+      "priceFrom": 53000,
       "image": "tortas-4.jpg",
       "size": "1/2 lb",
       "productName": "Torta leche con Dulce Fresas",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 48000,
+        "amount": 53000,
         "currency": "COP"
       }
     },
@@ -155,15 +155,15 @@
       "name": "1/4 lb Torta de leche con dulce de fresas",
       "shortDescription": "La torta de dulce de fresa es una opción fresca, suave y llena de sabor frutal.…",
       "description": "La torta de dulce de fresa es una opción fresca, suave y llena de sabor frutal. Está elaborada con un bizcocho esponjoso que se combina con capas de dulce de fresa, aportando un equilibrio perfecto entre dulzura y un ligero toque ácido que la hace irresistible.",
-      "price": 28000,
-      "priceFrom": 28000,
+      "price": 31000,
+      "priceFrom": 31000,
       "image": "tortas-4.jpg",
       "size": "1/4 lb",
       "productName": "Torta de leche con dulce de fresas",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 28000,
+        "amount": 31000,
         "currency": "COP"
       }
     },
@@ -173,15 +173,15 @@
       "name": "1/4 lb Torta Vainilla Brownie",
       "shortDescription": "La torta de vainilla con trozos de brownie es una combinación pensada para…",
       "description": "La torta de vainilla con trozos de brownie es una combinación pensada para quienes no se conforman con un solo sabor. Parte de un bizcocho de vainilla suave y esponjoso, que se mezcla con generosos trozos de brownie, aportando intensidad, humedad y un toque profundo de chocolate en cada bocado.",
-      "price": 28000,
-      "priceFrom": 28000,
+      "price": 31000,
+      "priceFrom": 31000,
       "image": "vb.jpeg",
       "size": "1/4 lb",
       "productName": "Torta Vainilla Brownie",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 28000,
+        "amount": 31000,
         "currency": "COP"
       }
     },
@@ -191,15 +191,15 @@
       "name": "1/2 lb Torta Vainilla Brownie",
       "shortDescription": "La torta de vainilla con trozos de brownie es una combinación pensada para…",
       "description": "La torta de vainilla con trozos de brownie es una combinación pensada para quienes no se conforman con un solo sabor. Parte de un bizcocho de vainilla suave y esponjoso, que se mezcla con generosos trozos de brownie, aportando intensidad, humedad y un toque profundo de chocolate en cada bocado.",
-      "price": 48000,
-      "priceFrom": 48000,
+      "price": 53000,
+      "priceFrom": 53000,
       "image": "vb.jpeg",
       "size": "1/2 lb",
       "productName": "Torta Vainilla Brownie",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 48000,
+        "amount": 53000,
         "currency": "COP"
       }
     },
@@ -209,15 +209,15 @@
       "name": "1/2 lb Pionono",
       "shortDescription": "La torta fría de pionono es una opción suave, cremosa y muy agradable al…",
       "description": "La torta fría de pionono es una opción suave, cremosa y muy agradable al paladar. Se elabora con capas de bizcocho tipo pionono, ligeras y esponjosas, que se combinan con una delicada crema inglesa, aportando una textura sedosa y un sabor fino.",
-      "price": 45000,
-      "priceFrom": 45000,
+      "price": 53000,
+      "priceFrom": 53000,
       "image": "pionono.jpg",
       "size": "1/2 lb",
       "productName": "Pionono",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 45000,
+        "amount": 53000,
         "currency": "COP"
       }
     },
@@ -227,15 +227,15 @@
       "name": "1/4 lb Pionono",
       "shortDescription": "La torta fría de pionono es una opción suave, cremosa y muy agradable al…",
       "description": "La torta fría de pionono es una opción suave, cremosa y muy agradable al paladar. Se elabora con capas de bizcocho tipo pionono, ligeras y esponjosas, que se combinan con una delicada crema inglesa, aportando una textura sedosa y un sabor fino.",
-      "price": 25000,
-      "priceFrom": 25000,
+      "price": 31000,
+      "priceFrom": 31000,
       "image": "pionono.jpg",
       "size": "1/4 lb",
       "productName": "Pionono",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 25000,
+        "amount": 31000,
         "currency": "COP"
       }
     },
@@ -245,15 +245,15 @@
       "name": "1/4 lb Pionono Baileys",
       "shortDescription": "El pionono Baileys es una versión más indulgente y sofisticada del clásico…",
       "description": "El pionono Baileys es una versión más indulgente y sofisticada del clásico pionono. Mantiene su base de bizcocho suave y enrollado, combinado con una crema delicada y sedosa, pero con el toque distintivo del licor tipo Baileys que aporta un sabor cremoso, ligeramente dulce y con notas sutiles a café y cacao.",
-      "price": 35000,
-      "priceFrom": 35000,
+      "price": 38000,
+      "priceFrom": 38000,
       "image": "BAILEYS.jpg",
       "size": "1/4 lb",
       "productName": "Pionono Baileys",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 35000,
+        "amount": 38000,
         "currency": "COP"
       }
     },
@@ -263,15 +263,15 @@
       "name": "1/2 lb Pionono Baileys",
       "shortDescription": "El pionono Baileys es una versión más indulgente y sofisticada del clásico…",
       "description": "El pionono Baileys es una versión más indulgente y sofisticada del clásico pionono. Mantiene su base de bizcocho suave y enrollado, combinado con una crema delicada y sedosa, pero con el toque distintivo del licor tipo Baileys que aporta un sabor cremoso, ligeramente dulce y con notas sutiles a café y cacao.",
-      "price": 55000,
-      "priceFrom": 55000,
+      "price": 60000,
+      "priceFrom": 60000,
       "image": "BAILEYS.jpg",
       "size": "1/2 lb",
       "productName": "Pionono Baileys",
       "productType": "standard",
       "pricing": {
         "type": "fixed",
-        "amount": 55000,
+        "amount": 60000,
         "currency": "COP"
       }
     },
